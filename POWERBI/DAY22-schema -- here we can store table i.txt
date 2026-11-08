@@ -1,0 +1,12 @@
+schema :-- here we can store table in a specific structure format
+
+bus        :-- if you are consider any table it will connect side two table 			except first and last table
+ring       :-- if you are consider any table it will connect side two table 
+star       :-- here the all dimension tables will connect with single(fact) table
+		>>>we will connect more then two tables with single table 
+snowflake  :-- collection of star schema
+
+
+page navigation :-- will used to navigate from one page another page
+
+RLS :-- ROW LEVEL SECURITY:-- will provide certain data to user based on condition

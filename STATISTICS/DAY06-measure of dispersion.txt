@@ -1,0 +1,10 @@
+measure of dispersion:
+
+range
+mean deviation
+variance               :-- the squared of mean deviation
+standard deviation     :-- the square root of variance
+			>>>the square root of squared mean deviation 
+iqr
+covariance
+skewness

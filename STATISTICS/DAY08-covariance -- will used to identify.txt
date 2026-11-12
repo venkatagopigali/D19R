@@ -1,0 +1,8 @@
+covariance :-- will used to identify the relation between two columns i.e. two variables 
+
+positive covariance  :-- here the both two variable either increased or decreased 
+			>>>cov(x,y)>0
+negative covariance  :-- if the first variable is increased then second variable is decreased and viceversa
+			>>>cov(x,y)<0
+zero covariance      :-- there will no specific relation 
+			>>>cov(x,y)=0

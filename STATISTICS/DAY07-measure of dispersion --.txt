@@ -1,0 +1,24 @@
+measure of dispersion :--
+
+range
+mean deviation
+variance
+standard deviation
+IQR               :-- Inter quartile range :-- will identify the outliers 
+		outlier :-- which data which to far from the group of points
+		>>>will convert the inconsistent data to consistent data
+Q2  :-- median of data
+Q1  :-- median of left side of Q2
+Q3  :-- median of right side of Q2
+
+IQR = Q3-Q1
+
+Qmax=Q3+(IQR*1.5)
+Qmin=Q1-(IQR*1.5)
+
+
+
+
+
+covariance 
+skewness

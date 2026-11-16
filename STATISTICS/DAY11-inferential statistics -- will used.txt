@@ -1,0 +1,25 @@
+inferential statistics :-- will used to predict the new outcomes based on previous data 
+
+testing       :-- will used to check the outcome is correct or not 
+		>>>z-test,t-test,che-square,anova
+
+correlation   :-- will identify how much strongly connected two variable
+
+
+probability  :--  the result of no.of possible succussive case to get an event divided by 			total possible case
+
+
+random experiment :-- will pick an event randomly and find the no.of successive possible 			cases to get that event in total sample space
+trail             :-- the process of getting a result
+outcome           :-- the possible result to be occur
+sample space      :-- total no.of of possibilities 
+event             :-- the successive element  i.e. subset of sample space
+
+
+
+
+
+
+
+
+

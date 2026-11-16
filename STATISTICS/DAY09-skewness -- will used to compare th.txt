@@ -1,0 +1,12 @@
+skewness :-- will used to compare the present data with previous data 
+
+positive (right)   :--here the present data is greater then past data 
+			>>>skewness>0
+			>>>mean>median>mode 
+negative (left)    :--here the present data is lower then past data
+			>>>skewness<0
+			>>> mean<median<mode 
+zero               :-- here the present data and past data are same 
+			>>>skewnees=0
+			>>>mean=median=mode 
+

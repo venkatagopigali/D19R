@@ -1,0 +1,26 @@
+rules of probability :-- 
+-----------------------------------------
+1.complement rule
+2.the probability result always in between 0 and 1
+3.the probability of sample space is always 1
+4.conditional probability 
+5.addictive rule    :-- here we are trying to get more then one event i.e. event will occur one after one
+
+mutually exclusive :-- there will no common data 
+
+mutually inclusive :-- there will be common data
+
+6.productive rule   :-- here we are trying to get more then one event i.e. all event will occur at a time 
+
+independent :-- 
+
+dependent :-- 
+
+
+
+
+
+
+
+
+ 

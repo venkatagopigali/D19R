@@ -1,0 +1,10 @@
+types of events :
+
+simple event           :-- here we are trying to get the result only one event at a time 
+compound event         :-- here we are trying to get the result more then one event at a time 
+independent            
+dependent 
+mutually inclusive 
+mutually exclusive 
+certain
+impossible event 

@@ -1,0 +1,14 @@
+rules of probability :-- 
+-------------------------------------
+>>>complement    :-- the sum of probability of getting and event and not getting the same event is always 1
+
+>>>the probability result always in between 0 and 1
+	0<=no.of possible successive case<=no.of possible cases
+	0<=values<=1
+
+>>>the sample space of probability is always 1  
+>>>conditional probability   :-- the  probability getting an 		event but after occurring another event 
+
+
+>>>addictive rule        :-- 
+>>>multiplication rule   :-- 

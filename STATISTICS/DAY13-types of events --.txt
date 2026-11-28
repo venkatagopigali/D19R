@@ -1,0 +1,13 @@
+types of events :-- 
+
+single event
+compound event
+dependent event     :-- here second event will dependent on first event occurrence 
+			 (without replacement)
+independent         :-- here second event will not dependent on first event
+			(with replacement)
+mutually exclusive  :-- there will be no common data in event 
+mutually inclusive  :-- there will be common data in events 
+certain event       :-- the successfully occurred event 
+impossible event    :-- the event which cannot be give the result 
+                        here the probability always --> zero

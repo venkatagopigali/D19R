@@ -1,0 +1,14 @@
+bays theorem :- if E1,E2,E3------En are mutually exclusive and mutually exhaustive and each and every event will intersect with each other then probability of getting an individual element from an specific event 
+
+
+
+
+
+
+
+
+
+
+
+
+

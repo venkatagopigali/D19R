@@ -1,0 +1,14 @@
+Poisson distribution :-- the probability of getting no.of successive case in infinite no.of independent trails 
+
+
+
+
+
+
+
+n = no.of independent trails 
+p = probability of getting a event 
+r = no.of successive cases
+λ = mean (np)
+
+

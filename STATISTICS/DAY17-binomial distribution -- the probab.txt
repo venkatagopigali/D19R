@@ -1,0 +1,10 @@
+binomial distribution :-- the probability of getting no.of successive case in finite no.of independent trails
+
+
+
+
+
+n  = no.of independent trails 
+r  = no.of successive cases 
+p  = probability getting an event individually
+q  = the probability not getting that same event 

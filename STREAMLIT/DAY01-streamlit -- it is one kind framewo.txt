@@ -1,0 +1,11 @@
+streamlit :-- it is one kind framework
+>>> will used to connect the front end and backend and database 
+
+install the streamlit:--
+-----------------------------------
+>>>pip install streamlit
+
+
+to run application :--
+------------------------
+>>>streamlit run file_name.py

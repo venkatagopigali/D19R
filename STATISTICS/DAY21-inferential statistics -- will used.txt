@@ -1,0 +1,43 @@
+inferential statistics :-- will used to predict new outcome based previous data 
+
+testing       :-- will used to check the outcome is correct or not 
+
+z-test,t-test,chi-square,ANOVA
+
+correlation   :-- will used to identify how much strongly connected the two variable 
+
+hypothesis testing :-- here we will compare the actual outcome and expected outcome 
+======================================================================================
+1.
+null hypothesis (H0)        :-- here the actual values and expected values are both same
+                    
+alternative hypothesis(H1)  :-- here the actual value and expected values are not same
+
+2.significance values :-- will used give assurance to output 
+
+alpha --> 0.05 (negative case ) --> 0.95 (positive case)
+alpha --> 0.10 (negative case)  --> 0.90 (positive case)
+alpha --> 0.95 (negative case)  --> 0.05 (positive case) 
+
+3.testing :-- will used to identify original outcome 
+
+z-test,t-test,chi-square,ANOVA
+
+4.comparision 
+ >>>will compare original outcome and predicted outcome 
+5.conclusion :-- mentions statement that output is correct or not 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

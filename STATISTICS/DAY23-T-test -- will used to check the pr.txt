@@ -1,0 +1,5 @@
+T-test :-- will used to check the predicted outcome from continuous 
+	>>>will used when no.of sample space <=30
+
+>>>it will depended on degree of freedom 
+	>>>dof=no.of sample sapces-1

@@ -1,0 +1,1 @@
+normal distribution :-- the probability getting an event in continuous data 

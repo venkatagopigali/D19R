@@ -1,0 +1,3 @@
+z-test :-- will used to perform operations on continuous data 
+	>>>will used to compare the z_score values and original values 
+	>>>will use when the sample spaces are >=30 

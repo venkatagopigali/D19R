@@ -1,0 +1,1 @@
+central limit theorem :-- the probability of getting an event in between two range values by splitting into  sample space 

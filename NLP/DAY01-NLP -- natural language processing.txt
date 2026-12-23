@@ -1,0 +1,9 @@
+NLP :-- natural language processing :-- 
+>>>will used to clean the text and converting into vector data to train a model 
+
+
+>>>will used in language translator 
+>>>sentiment analysis 
+>>>suggestion words 
+
+

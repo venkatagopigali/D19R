@@ -1,0 +1,5 @@
+chi-square testing :-- here we can apply  to test the two categorical or discreet columns
+
+>>it will dependent on degree of freedom 
+if you have two categorical column 
+>>>dof=(n-1)*(n-1)

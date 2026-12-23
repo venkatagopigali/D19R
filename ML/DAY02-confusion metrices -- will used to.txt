@@ -1,0 +1,25 @@
+confusion metrices :-- will used to check the outcome is correct or not which predicted by classification type of algorithms 
+
+TP(true positive)     :-- here the both human predicted valued and machine predicted values are true
+TN(true negative)     :-- here the both human predicted valued and machine predicted values are false
+FP(false positive)     :-- here the  human predicted valued false and machine predicted values are true
+FN(false negative)    :-- :-- here the  human predicted valued true and machine predicted values are false
+
+
+
+accuracy     :-- will check the how percentage outcome predicted by machine correctly
+
+		>>>accuracy=(tp+tn)/(tp+tn+fp+fn)
+
+precision    :-- no.of values predicated correctly by machine after human predicted correctly
+		>>>precision=tp/(tp+fp)
+recall       :-- no.of values predicated wrong by machine after human predicted correctly
+		>>>recall=tp/(tp+fn)
+f1_score    :-- will identify the sensitivity of model 
+		>>>f_score=2*(precision*recall)/(precision+recall)
+
+
+
+
+
+

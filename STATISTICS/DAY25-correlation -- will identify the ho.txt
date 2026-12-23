@@ -1,0 +1,6 @@
+correlation :-- will identify the how much strongly connected two column 
+
+
+positive correlation    :-- here we will get answer in between 0.1 t0 1 
+negative correlation    :-- here we will get answer in between -0.1 to -1
+zero correlation        :-- here we will get zero 

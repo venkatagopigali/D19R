@@ -1,0 +1,6 @@
+fitting :-- will used to check the model is working properly or not 
+
+
+over fitting     :-- here the both train data and test data accuracy are high 		(above 90) or here the train data accuracy is above 90 and test data 		accuracy below 60
+under fitting    :-- here the both test and train data accuracy below 70 or train 			accuracy is below 70 and test accuracy above 90
+fit              :-- here the both test and train accuracy is in between 80 to 90 

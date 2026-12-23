@@ -1,0 +1,17 @@
+error rate :-- the difference between the human prediction and machine predicted values 
+	error_rate=actual value-predicted value
+
+
+evolution metrics :-- will used to check the outcome is correct or not which is predicted by regression type of algorithms 
+
+
+
+MAE     :-- mean absolute error 
+MSE     :-- mean squared error 
+RMSE    :-- root mean squared error 
+R2      :--
+
+
+
+
+

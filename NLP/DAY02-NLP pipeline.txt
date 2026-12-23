@@ -1,0 +1,17 @@
+NLP pipeline:
+---------------------------
+get data (text,docx,pdf)
+||
+text preprocessing 
+||
+tokenization
+||
+stemming/lemmatization
+||
+embeddings 
+||
+vectorDatabase 
+||
+model
+||
+prediction 

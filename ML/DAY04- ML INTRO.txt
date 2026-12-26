@@ -1,0 +1,23 @@
+ML :-- machine learning :-- will used to used reduce the human efforts 
+>>>here we can preform task with model
+>>>model :-- it is kind of algorithms which is used to step by step solution to solve a problem 
+
+supervised algorithms     :-- we have labeled data i.e. we have both input features and output features or we have both independent variables and dependent variable
+
+regression        :-- here we have continuous data in dependent variable
+classification    :-- her we have categorical data in dependent variable 
+
+
+unsupervised algorithms   :-- we don't have any labeled data i.e. we don't have dependent variable
+			>>>clustering type of algorithms  
+reinforment  algorithms   :-- we can learn from past mistakes 
+			or it is reward and penalty based
+
+
+
+
+
+
+
+
+

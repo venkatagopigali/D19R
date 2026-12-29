@@ -1,0 +1,50 @@
+ml workflow :-- 
+===========================
+get data     (.csv,.xlsx,.html,api's ect ---)
+   ||
+pre processing (will identify null,which values is used to fill,spelling mistakes,duplicates,outliers,covarience,correlation)
+   || 
+data cleaning (will convert messy data into 100% correct data)
+   ||
+feature extraction (will sperate input and out column or independent variables and dependent variables)
+   ||
+train-test-split   (80-->train,20 --> test)
+   ||
+model selection
+   ||
+model evolution 
+
+
+
+supervised learning algorithms :-- we have labeled data 
+we have we both independent variable and dependent variables 
+
+regression      :-- we have continuous data in dependent variable
+	>>>we can evaluate regression type models buy using evolution metrics (MAE,MSE,RMSE,R2_SCORE)
+
+
+classification  :-- we have categorical data in dependent variable 
+	>>>we can evaluate classification type of models by using confusion metrics (accuracy,precision,recall,f1_score)
+
+
+linear regression        --> Regression
+logistic regression      --> classification 
+knn                      --> Regression,classification
+decision tree            --> classification,Regression
+random forest            --> classification,Regression
+svm                      --> classification,Regression
+naviey bayes             --> classification 
+xgboost                  --> Regression,classification
+
+
+
+
+
+
+
+
+
+
+
+
+   

@@ -1,0 +1,10 @@
+get data :-- will used to extract the information from other location python platform 
+		>>>ex :-- .txt,.pdf,.docx, websites etc---
+
+text preprocessing :-- we are used to perform cleaning operation on text data 
+
+lowercase 
+punctuations 
+stopwords 
+duplicates 
+numbers 

@@ -1,0 +1,7 @@
+tokenization :-- the process of converting  from large text into small unit of data 
+
+token :-- a small piece of unit
+
+character tokenization   :-- will used to convert the text a single character token
+word tokenization        :-- will used to convert the text into small words of tokens (" ")
+sentence tokenization    :-- will used to convert the text into sentences tokens(.)

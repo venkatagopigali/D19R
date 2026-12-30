@@ -1,0 +1,4 @@
+linear regression :-- it is regression type of algorithms 
+>>>here we can send continuous data into both input features and output feature or independent variable and dependent variables
+
+	>>>y=mx+c

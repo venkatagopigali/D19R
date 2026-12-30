@@ -1,0 +1,7 @@
+stemming/lemmatization :-- will used to reduce the no.of tokens and will used to reduce the vectordatabase size
+
+
+stemming :-- will used to convert into root word 
+		>>>here meaning same and spelling is almost same 
+
+lemmatization :-- here the meaning is same but spelling different 

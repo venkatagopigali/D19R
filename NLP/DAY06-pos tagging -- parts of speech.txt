@@ -1,0 +1,7 @@
+pos tagging :-- parts of speech 
+
+
+noun         --> n
+verb         --> v
+adjective    --> a
+adverb       --> r
